@@ -1,0 +1,29 @@
+{	
+	"id": "SELV02",
+	"name": "SELV02",
+	"title": "Dice So Nice - Q WORKSHOP Elvish White & Black",
+	"description": "Adds a set of Q WORKSHOP Elvish 3D Dice to Dice-So-Nice",
+	"version": "1.0.1",
+	"compatibility": {
+        "minimum": 13,
+        "verified": "13.347"
+    },
+	"authors": [
+    {
+      "name": "Q WORKSHOP",
+      "email": "shop@q-workshop.com",
+      "url": "https://q-workshop.com"
+    }
+  ],
+	"dependencies": [
+		{
+			"type": "module",
+			"name": "dice-so-nice"
+		}
+	],
+	"scripts": [
+		"SELV02.js"
+	],
+	"manifest": "https://q-workshop.com/pl/qw/vtt/SELV02/module.json",
+	"download": "https://q-workshop.com/pl/qw/vtt/SELV02/SELV02.zip"
+}
